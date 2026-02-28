@@ -36,7 +36,7 @@ jobs:
         uses: actions/checkout@v4
 
       # ---------------------------------------------------------
-      # 3. Clone and build Repo A (scratch image)
+      # 3. Clone and build Repo ccs3-windows-apps (scratch image)
       # ---------------------------------------------------------
       - name: Checkout Repo ccs3-windows-apps
         uses: actions/checkout@v4
@@ -76,7 +76,7 @@ jobs:
             ccs3-operator
 
       # ---------------------------------------------------------
-      # 5. Clone and build Repo C (scratch image)
+      # 5. Clone and build Repo ccs3-qrcode-signin (scratch image)
       # ---------------------------------------------------------
       - name: Checkout Repo ccs3-qrcode-signin
         uses: actions/checkout@v4
@@ -92,7 +92,7 @@ jobs:
             ccs3-qrcode-signin
 
       # ---------------------------------------------------------
-      # 6. Clone and build final repo computerclubsystem/ccs3-backend that uses scratch images
+      # 6. Clone and build final repo ccs3-backend that uses scratch images
       # ---------------------------------------------------------
       - name: Checkout Final Repo ccs3-backend
         uses: actions/checkout@v4
