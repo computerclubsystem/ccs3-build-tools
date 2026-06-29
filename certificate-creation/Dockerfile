@@ -1,19 +1,6 @@
-FROM alpine:3.20
+FROM node:26-slim
 
-RUN apk add --no-cache openssl bash
-
-WORKDIR /pki
-
-# Default OpenSSL config
-COPY openssl.cnf /etc/ssl/openssl.cnf
-
-# Scripts
-COPY create-ca.sh /usr/local/bin/create-ca
-COPY create-cert.sh /usr/local/bin/create-cert
-
-RUN chmod +x /usr/local/bin/create-ca /usr/local/bin/create-cert
-
-# Volume for generated material
-VOLUME ["/pki"]
-
-ENTRYPOINT ["/bin/bash"]
+WORKDIR /app
+RUN npm install node-forge@1.4.0 --save-exact
+COPY create-ca.mjs .
+COPY create-cert.mjs .
