@@ -17,7 +17,7 @@ Use the sample below to create CA certificate which will be used later to create
 ```bash
 docker run --rm -it -v "d:\dev\computerclubsystem\sample-certs:/pki" computerclubsystem/create-certs node create-ca.mjs ccs3-ca "/C=BG/ST=YourTown/O=YourCompany/CN=CCS3 CA" ca-password
 ```
-This will create files named `ccs3-ca.crt` and `ccs3` in the specified folder. Install the `ccs3-ca.crt` file on all client computers (you will need to log in as administrator or provide administrator credentials). Steps to install (copy the file `ccs3-ca.crt` on a USB drive or share it over the network so client computers can access it):
+This will create files named `ccs3-ca.crt` and `ccs3-ca.key` in the specified folder. Install the `ccs3-ca.crt` file on all client computers (you will need to log in as administrator or provide administrator credentials). Steps to install (copy the file `ccs3-ca.crt` on a USB drive or share it over the network so client computers can access it):
 - Right click on the `ccs3-ca.crt` file
 - Select `Install Certificate`
 - For "Store Location" select `Local Machine`
