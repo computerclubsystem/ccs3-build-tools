@@ -1,13 +1,13 @@
 # ComputerClubSystem certificate creation
 
-## Build the image
+## (Optional) Build the Docker image
 The image `computerclubsystem/create-certs` is already published to Docker Hub but if you need to build it locally, navigate to the folder where the files `create-ca.mjs`, `create-cert.mjs` and `Dockerfile` are and execute:
 ```bash
 docker buildx build -t computerclubsystem/create-certs .
 ```
 
 ## Prepare local folder for certificate files
-Create a folder where the certificate files will be created and provide it as volume ("d:\dev\computerclubsystem\sample-certs" in the samples below)
+Create a folder where the certificate files will be created - "d:\dev\computerclubsystem\sample-certs" in the samples below
 
 ## Prepare your data
 All samples contain placeholders like `BG` (two-letter country code), `YourTown`, `YourCompany`, `CCS3 CA`, `servername` (the name of the computer where Kubernetes cluster is installed), `ca-password` / `operator-connector-password` etc. - replace them with appropriate values
