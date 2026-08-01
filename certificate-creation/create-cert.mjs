@@ -77,7 +77,7 @@ const createCertificate = ({ subject, san, eku, issuerCert, issuerKey }) => {
 
     cert.validity.notBefore = new Date();
     cert.validity.notAfter = new Date();
-    cert.validity.notAfter.setFullYear(cert.validity.notBefore.getFullYear() + 2);
+    cert.validity.notAfter.setFullYear(cert.validity.notBefore.getFullYear() + 10);
 
     cert.setSubject(subject.subjectAttrs);
     cert.setIssuer(issuerCert.subject.attributes);
