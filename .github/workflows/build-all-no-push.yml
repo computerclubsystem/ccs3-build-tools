@@ -1,4 +1,4 @@
-name: CCS3 Multi-Repo Build
+name: Build without DockerHub push
 
 on:
   workflow_dispatch:
